@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Use TanStack Start file routes with URL-based search, specialty, sorting and pagination, so catalog views are shareable.
+- Keep the hospital catalog in Lovable Cloud with read-only public access; visitors never write imported records.
+- Read counts and specialty distributions through a security-invoker aggregate and apply list search in the database, so summaries and filtering cover every record.
