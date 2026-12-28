@@ -1,3 +1,8 @@
+import { z } from 'zod';
+export const catalogSearchSchema = z.object({
+  q: z.union([z.string(), z.number()]).transform(String).optional(),
+  specialty: z.string().optional(), page: z.number().optional(), sort: z.string().optional(), view: z.string().optional(),
+});
 export function normalizeSearch(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 }

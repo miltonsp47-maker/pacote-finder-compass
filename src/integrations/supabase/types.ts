@@ -19,6 +19,7 @@ export type Database = {
           anesthesia_code: string
           anesthesia_value: number | null
           code: string
+          composition: Json | null
           details: NonNullable<Json>
           hospital_code: string
           hospital_value: number | null
@@ -38,6 +39,7 @@ export type Database = {
           anesthesia_code?: string
           anesthesia_value?: number | null
           code: string
+          composition?: Json | null
           details?: NonNullable<Json>
           hospital_code?: string
           hospital_value?: number | null
@@ -56,6 +58,7 @@ export type Database = {
           anesthesia_code?: string
           anesthesia_value?: number | null
           code?: string
+          composition?: Json | null
           details?: NonNullable<Json>
           hospital_code?: string
           hospital_value?: number | null
@@ -69,6 +72,22 @@ export type Database = {
           source_sheet?: string
           specialty?: string
           total_value?: number | null
+        }
+        Relationships: []
+      }
+      package_composition_import: {
+        Row: {
+          composition: NonNullable<Json>
+          id: number
+        }
+        ComputedFields: never
+        Insert: {
+          composition: NonNullable<Json>
+          id: number
+        }
+        Update: {
+          composition?: NonNullable<Json>
+          id?: number
         }
         Relationships: []
       }

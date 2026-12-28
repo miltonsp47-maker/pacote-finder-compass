@@ -1,0 +1,1 @@
+COMMENT ON TABLE public.package_composition_import IS 'DEPRECATED: completed composition import; canonical data is hospital_packages.composition';
